@@ -1,0 +1,16 @@
+{
+  "gitSyncId": "6b0c5487c8d6e4ab35d2d6da_cc6b44f9-aab6-405d-92e9-c1066a40c9c2",
+  "id": "Page1_RoomLogic",
+  "unpublishedCollection": {
+    "name": "RoomLogic",
+    "pageId": "Page1",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "rooms",
+        "value": "[{\n  id: \"a-101\",\n  name: \"A-101\",\n  building: \"Engineering Building\",\n  floor: 1,\n  capacity: 30,\n  equipment: [\"Projector\", \"Whiteboard\", \"Audio System\"],\n  isBlocked: false,\n  bookings: [{\n    start: \"09:00\",\n    end: \"10:00\"\n  }, {\n    start: \"11:30\",\n    end: \"12:30\"\n  }, {\n    start: \"14:00\",\n    end: \"15:30\"\n  }, {\n    start: \"17:00\",\n    end: \"18:00\"\n  }]\n}, {\n  id: \"a-102\",\n  name: \"A-102\",\n  building: \"Engineering Building\",\n  floor: 1,\n  capacity: 20,\n  equipment: [\"Whiteboard\"],\n  isBlocked: true,\n  bookings: [{\n    start: \"10:00\",\n    end: \"11:00\"\n  }, {\n    start: \"13:00\",\n    end: \"14:00\"\n  }]\n}, {\n  id: \"b-201\",\n  name: \"B-201\",\n  building: \"Science Building\",\n  floor: 2,\n  capacity: 40,\n  equipment: [\"Projector\", \"Video Conferencing\", \"Smartboard\", \"Audio System\"],\n  isBlocked: false,\n  bookings: [{\n    start: \"08:30\",\n    end: \"09:30\"\n  }, {\n    start: \"16:00\",\n    end: \"17:00\"\n  }]\n}, {\n  id: \"c-305\",\n  name: \"C-305\",\n  building: \"Library Building\",\n  floor: 3,\n  capacity: 12,\n  equipment: [\"Whiteboard\", \"Video Conferencing\"],\n  isBlocked: false,\n  bookings: [{\n    start: \"10:00\",\n    end: \"11:30\"\n  }, {\n    start: \"15:00\",\n    end: \"16:00\"\n  }]\n}, {\n  id: \"d-110\",\n  name: \"D-110\",\n  building: \"Business Building\",\n  floor: 1,\n  capacity: 50,\n  equipment: [\"Projector\", \"Audio System\", \"Video Conferencing\"],\n  isBlocked: false,\n  bookings: [{\n    start: \"09:00\",\n    end: \"10:30\"\n  }, {\n    start: \"13:00\",\n    end: \"14:30\"\n  }, {\n    start: \"16:00\",\n    end: \"17:30\"\n  }]\n}]"
+      }
+    ]
+  }
+}
